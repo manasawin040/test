@@ -1,0 +1,7 @@
+{
+  "name": "Penalty Management System (ระบบหักคะแนนความผิด)",
+  "description": "A comprehensive web application for managing user penalty points, recording offenses, and tracking history with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
